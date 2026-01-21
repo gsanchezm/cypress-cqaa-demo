@@ -1,0 +1,9 @@
+[
+  { "name": "validUser", "username": "Heath93", "password": "s3cret", "expected": "success" },
+  {
+    "name": "invalidPassword",
+    "username": "UserA",
+    "password": "wrong-password",
+    "expected": "error"
+  }
+]
